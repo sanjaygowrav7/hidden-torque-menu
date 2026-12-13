@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The Hidden Torque – Menu</title>
+<meta name="claude:search" content="Mobile QR-code menu for The Hidden Torque, a coffee bar and rice bowls cafe. Browse ten emerald and wood themed sections, search dishes, filter veg or non-veg, and build a table list to show your server. A digital cafe menu.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Montserrat:wght@800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark;--cream:#FAF7F2;--ink:#161918}
+*,::before,::after{box-sizing:inherit;margin:0;-webkit-tap-highlight-color:transparent}
+html{background:#0B2E23;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{min-height:100vh;font:500 15px/1.35 "Plus Jakarta Sans",system-ui,sans-serif;color:#fff;background:linear-gradient(160deg,#0B2E23,#144838) fixed;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#0B2E23;z-index:25}
+button,input,select,textarea{font:inherit;color:inherit;cursor:pointer}
+#app{max-width:560px;margin:auto}
+.slat{background:repeating-linear-gradient(90deg,#5C3A21 0 3px,#C68B59 3px 11px,#9C663B 11px 14px)}
+.logo{text-align:center}
+.logo h1{font:800 clamp(22px,7.5vw,32px)/1.1 Montserrat,sans-serif;letter-spacing:.07em;color:#FFF3C4;text-shadow:0 0 18px rgba(255,226,140,.55),0 2px 0 rgba(0,0,0,.45)}
+.logo p{font:clamp(18px,5.5vw,22px) "Kaushan Script",cursive;color:#F7E24B;text-shadow:0 0 14px rgba(247,226,75,.45);margin-top:4px}
+.hd{padding:26px 18px 16px}
+.strip{height:12px;margin:0 16px;border-radius:8px;opacity:.9;box-shadow:0 8px 16px -6px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.3)}
+#sp{position:fixed;inset:0;z-index:60;display:grid;place-items:center;background:linear-gradient(160deg,#0B2E23,#144838);transition:opacity .5s,visibility .5s}
+#sp.out{opacity:0;visibility:hidden}
+#sp::before{content:"";position:absolute;inset:0 0 40%;opacity:.28;background:inherit;background:repeating-linear-gradient(90deg,#5C3A21 0 3px,#C68B59 3px 11px,#9C663B 11px 14px);transform-origin:top;animation:sl .9s ease-out both;-webkit-mask:linear-gradient(#000 40%,transparent);mask:linear-gradient(#000 40%,transparent)}
+#sp .logo{position:relative}
+#sp h1{font-size:clamp(28px,10vw,44px);animation:rise .7s .1s both}
+#sp p{font-size:clamp(22px,7vw,30px);animation:rise .7s .4s both}
+@keyframes sl{from{transform:scaleY(0)}}
+@keyframes rise{from{opacity:0;transform:translateY(18px) scale(.96);filter:blur(6px)}}
+@keyframes up{from{opacity:0;transform:translateY(22px)}}
+@keyframes drop{from{opacity:0;transform:translate3d(var(--x),-70vh,0) rotate(var(--r))}55%{opacity:1}}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:20px 16px 40px}
+.tile{position:relative;overflow:hidden;border-radius:24px;padding:14px;min-height:132px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;gap:14px;border:1px solid rgba(198,139,89,.4);background:linear-gradient(145deg,rgba(255,255,255,.22),rgba(255,255,255,.05) 55%,rgba(168,223,213,.1));-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:inset 0 1px 0 rgba(255,255,255,.5),inset 0 -16px 26px rgba(0,0,0,.22),0 24px 34px -14px rgba(0,0,0,.7),0 6px 10px -4px rgba(0,0,0,.45);transition:transform .35s cubic-bezier(.2,.9,.3,1.3),box-shadow .35s;animation:up .6s var(--d) backwards}
+.tile::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.3) 50%,transparent 65%);transform:translateX(-130%);transition:transform .9s}
+.tile::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.1;mix-blend-mode:overlay;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E")}
+.tile:hover,.tile:active{transform:translateY(-5px) scale(1.015);box-shadow:inset 0 1px 0 rgba(255,255,255,.6),inset 0 -16px 26px rgba(0,0,0,.22),0 34px 44px -14px rgba(0,0,0,.75),0 0 0 1px rgba(231,192,106,.5)}
+.tile:hover::before,.tile:active::before{transform:translateX(130%)}
+.hero{grid-column:1/-1;min-height:112px;border-color:rgba(231,192,106,.6);background:linear-gradient(145deg,rgba(231,192,106,.3),rgba(255,255,255,.05) 60%,rgba(217,56,41,.14))}
+.ic{width:46px;height:46px;border-radius:15px;display:grid;place-items:center;color:#A8DFD5;background:linear-gradient(145deg,rgba(255,255,255,.3),rgba(255,255,255,.05));box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -6px 10px rgba(0,0,0,.2),0 10px 16px -6px rgba(0,0,0,.6);position:relative;z-index:1}
+.hero .ic{color:#F3D9A6}
+.ic svg{width:25px;height:25px}
+.tn{display:block;font-weight:700;font-size:15px;position:relative;z-index:1}
+.tc{display:block;font-size:12px;color:rgba(255,255,255,.65);margin-top:2px}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;padding:10px 14px 10px;background:rgba(11,46,35,.85);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid rgba(198,139,89,.35);box-shadow:0 12px 20px -12px rgba(0,0,0,.6)}
+.r1{display:flex;gap:10px}
+.back{flex:none;border-radius:14px;padding:9px 12px;font-weight:700;font-size:13px;border:1px solid rgba(255,255,255,.2);background:linear-gradient(145deg,rgba(255,255,255,.2),rgba(255,255,255,.05));box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 8px 14px -6px rgba(0,0,0,.6)}
+#s{flex:1;min-width:0;border-radius:14px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.09);padding:9px 12px;outline:0;cursor:text}
+#s:focus{border-color:#38B29D;box-shadow:0 0 0 3px rgba(56,178,157,.3)}
+.pills,.chips,.tr{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-top:9px}
+.p{flex:none;border-radius:99px;padding:7px 13px;font-weight:600;font-size:13px;white-space:nowrap;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.08);transition:transform .25s,background .25s}
+.p:active{transform:scale(.94)}
+.p.on{background:linear-gradient(145deg,#4fd0ba,#2a9a86);color:#04251d;border-color:transparent;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 6px 12px -4px rgba(56,178,157,.7)}
+main{padding-bottom:120px}
+.sh{font:400 23px "Kaushan Script",cursive;color:#F3D9A6;margin:20px 18px 10px;padding-bottom:6px;position:relative}
+.sh::after{content:"";position:absolute;left:0;bottom:0;width:70px;height:4px;border-radius:4px;opacity:.85;background:repeating-linear-gradient(90deg,#5C3A21 0 2px,#C68B59 2px 6px,#9C663B 6px 8px)}
+.card{position:relative;display:flex;gap:10px;align-items:center;margin:0 14px 11px;padding:12px 12px 12px 14px;border-radius:18px;color:var(--ink);background:linear-gradient(180deg,#fff,var(--cream));box-shadow:inset 0 1px 0 #fff,0 12px 20px -10px rgba(0,0,0,.65),0 2px 4px rgba(0,0,0,.25);transition:transform .3s cubic-bezier(.2,.9,.3,1.4),box-shadow .3s}
+.card:hover,.card:active{transform:translateY(-5px) scale(1.015);box-shadow:inset 0 1px 0 #fff,0 24px 30px -12px rgba(0,0,0,.7),0 4px 8px rgba(0,0,0,.25)}
+.card.sel{box-shadow:0 0 0 2px #E7C06A,0 0 0 5px rgba(56,178,157,.5),0 16px 26px -12px rgba(0,0,0,.65)}
+.drop{animation:drop .85s var(--d) cubic-bezier(.22,1.3,.36,1) backwards}
+.dot{flex:none;position:relative;width:14px;height:14px;border:1.5px solid;border-radius:3px}
+.dot::after{content:"";position:absolute;inset:3px;border-radius:50%;background:currentColor}
+.dot.v{color:#1f9d4c}.dot.n{color:#c0392b}.dot.s{color:#2b7bb9}
+.dot:not(.v):not(.n):not(.s){display:none}
+.nm{flex:1;min-width:0;font-weight:600}
+.bs,.sz{display:inline-block;margin-left:6px;vertical-align:middle;font-weight:700;font-size:9.5px;line-height:1;letter-spacing:.05em;text-transform:uppercase;padding:3px 7px;border-radius:99px;color:#fff;background:linear-gradient(180deg,#ee4a39,#D93829);box-shadow:0 3px 6px rgba(217,56,41,.45),inset 0 1px 0 rgba(255,255,255,.4)}
+.sz{background:linear-gradient(180deg,#4fd0ba,#2a9a86);color:#04251d;box-shadow:0 3px 6px rgba(42,154,134,.4)}
+.hero .bs{position:absolute;top:12px;right:12px;margin:0;z-index:1}
+.pr{display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.ch{display:flex;align-items:center;gap:8px;font-size:14px}
+.ch small{color:#6b6b63;font-size:11px;font-weight:600}
+.add{width:32px;height:30px;border-radius:10px;border:0;font-size:18px;font-weight:700;color:#fff;background:linear-gradient(145deg,#4fd0ba,#1d8a77);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 7px 12px -5px rgba(29,138,119,.9);transition:transform .2s}
+.add:active{transform:scale(.88)}
+.st{display:inline-flex;align-items:center;gap:3px;background:#0B2E23;border-radius:11px;padding:2px;color:#fff;box-shadow:inset 0 2px 4px rgba(0,0,0,.5)}
+.st button{width:27px;height:26px;border:0;border-radius:9px;font-size:16px;background:rgba(255,255,255,.14)}
+.st em{min-width:20px;text-align:center;font-style:normal;font-weight:700}
+.bld{flex-direction:column;align-items:stretch;background:linear-gradient(145deg,#fff,#EFE6D6);border:2px solid rgba(198,139,89,.5)}
+.bld h3{font:400 20px "Kaushan Script",cursive;color:#5C3A21;margin-bottom:8px}
+.bld label{display:block;font-size:12px;font-weight:600;color:#6b6b63}
+#bb{display:block;width:100%;margin-top:4px;padding:10px;border-radius:12px;border:1px solid #d8cdb9;background:#fff;color:var(--ink)}
+.bld .p{color:var(--ink);background:#fff;border-color:#d8cdb9}
+.bld .p.on{color:#04251d}
+.tr{padding:10px 0}
+.add2{width:100%;border:0;border-radius:14px;padding:12px;font-weight:700;color:#fff;background:linear-gradient(145deg,#4fd0ba,#1d8a77);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 10px 16px -8px rgba(29,138,119,.9)}
+.em{text-align:center;padding:40px;color:rgba(255,255,255,.7)}
+#cb{position:fixed;z-index:30;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));width:min(92vw,520px);transform:translate(-50%,220%);display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-radius:20px;border:1px solid rgba(255,255,255,.3);font-weight:700;background:linear-gradient(145deg,rgba(56,178,157,.96),rgba(18,96,80,.96));-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 20px 32px -10px rgba(0,0,0,.75);transition:transform .5s cubic-bezier(.2,.9,.3,1.3)}
+#cb.show{transform:translate(-50%,0)}
+#cb:active{transform:translate(-50%,-3px) scale(.99)}
+#dr{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.55);visibility:hidden;opacity:0;transition:opacity .3s,visibility .3s}
+#dr.on{visibility:visible;opacity:1}
+.pn{position:absolute;left:0;right:0;bottom:0;max-width:560px;margin:auto;max-height:86vh;overflow:auto;padding:20px 18px calc(20px + env(safe-area-inset-bottom,0px));border-radius:26px 26px 0 0;color:var(--ink);background:var(--cream);transform:translateY(100%);transition:transform .45s cubic-bezier(.2,.9,.3,1.1)}
+#dr.on .pn{transform:none}
+.pn h3{font:400 24px "Kaushan Script",cursive;color:#144838;margin-bottom:8px}
+.ln{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #e6dfd0}
+.ln>div{flex:1;min-width:0}.ln small{display:block;color:#6b6b63;font-size:11px}.lp{min-width:52px;text-align:right;font-weight:700}
+.em2{padding:16px 0;color:#6b6b63}
+#nt{width:100%;min-height:64px;margin:12px 0;padding:10px;border-radius:12px;border:1px solid #d8cdb9;background:#fff;color:var(--ink);resize:none;cursor:text}
+.tot{display:flex;justify-content:space-between;font-size:18px;font-weight:700;margin-bottom:12px}
+.go{width:100%;border:0;border-radius:16px;padding:14px;font-weight:700;font-size:16px;color:#fff;background:linear-gradient(145deg,#1f6b57,#0B2E23);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 12px 18px -8px rgba(0,0,0,.6)}
+#sv{position:fixed;inset:0;z-index:70;overflow:auto;background:linear-gradient(160deg,#0B2E23,#144838);visibility:hidden;opacity:0;transition:opacity .35s,visibility .35s}
+#sv.on{visibility:visible;opacity:1}
+.sp2{max-width:560px;margin:auto;padding:calc(28px + env(safe-area-inset-top,0px)) 20px 40px}
+.sp2 h2{font:400 28px "Kaushan Script",cursive;color:#F3D9A6;margin-bottom:16px}
+.sl{display:flex;gap:12px;font-size:22px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.15)}.sl span{color:#7be0cd;font-weight:700;min-width:48px}
+.sn{margin:16px 0;padding:12px;border-radius:12px;background:rgba(255,255,255,.1);font-size:17px}
+.stt{font-size:30px;font-weight:700;margin:20px 0}
+.tile .ic svg{filter:drop-shadow(0 2px 3px rgba(0,0,0,.45));animation:bob 3.2s ease-in-out infinite}
+.tw{animation:tw 2.4s ease-in-out infinite}
+.ic.shk{animation:shk .45s ease-in-out}
+.fl{position:fixed;left:0;top:0;z-index:80;pointer-events:none;font-size:38px;line-height:1;color:#F3D9A6;filter:drop-shadow(0 6px 10px rgba(0,0,0,.5)) drop-shadow(0 0 12px rgba(247,226,75,.6))}
+@keyframes bob{50%{transform:translateY(-2px)}}
+@keyframes tw{0%,100%{opacity:.1}50%{opacity:1}}
+@keyframes shk{0%,100%{transform:none}15%{transform:rotate(-14deg) scale(1.15)}35%{transform:rotate(12deg) scale(1.15)}55%{transform:rotate(-8deg) scale(1.08)}75%{transform:rotate(5deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01ms!important}}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A8DFD5"/><stop offset="1" stop-color="#F3D9A6"/></linearGradient></defs></svg>
+<div id="app"></div>
+<button id="cb" data-a="open"><span></span><span>View My Table List ›</span></button>
+<div id="dr" data-a="close"><div class="pn"><h3>My Table List</h3><div id="dl"></div><textarea id="nt" placeholder="Kitchen or spice notes (optional)"></textarea><div class="tot"><span>Estimated total</span><b id="tt">₹0</b></div><button class="go" data-a="show">Show Order to Server</button></div></div>
+<div id="sv"></div>
+<div id="sp" data-a="skip"><div class="logo"></div></div>
+<script>
+const $=s=>document.querySelector(s),LG='<h1>THE HIDDEN TORQUE</h1><p>Coffee Bar &amp; Rice Bowls</p>';
+const I=["M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z","M5 10h14l-1.4 10H6.4zM8 10V4M12 10V3M16 10V5","M3 11h18a9 9 0 0 1-18 0zM8 7c0-1.5 1.5-1.5 1.5-3M13 7c0-1.5 1.5-1.5 1.5-3","M4 19h16M5 19a7 7 0 0 1 14 0M12 12V9M10 9h4","M3 12h18a9 9 0 0 1-18 0zM8 12c.5-3 2-5 4-5s3.5 2 4 5","M4 10a8 6 0 0 1 16 0zM3 14h18M5 18h14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z","M12 21L3.5 6a16 16 0 0 1 17 0zM9.5 10h.01M14 11h.01M12 15h.01","M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM16 11h2a2 2 0 0 1 0 4h-2M8 3v3M12 3v3","M6 5h12l-1.5 15h-9zM6 10h12M13 5l2-3","M7 11a5 5 0 0 1 10 0zM7.5 11L12 21l4.5-10"];
+const ic=i=>`<svg viewBox="0 0 24 24" fill="none" stroke="url(#gg)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="${I[i]}" fill="url(#gg)" fill-opacity=".22"/><path class="tw" d="M19.5 2.5v3M18 4h3" stroke-width="1.2"/></svg>`;
+const P=(s,f)=>s.split(';').map(x=>{const[a,b,c='']=x.split('~');return{n:a,p:b.split('/').map(Number),f:f+c}});
+const S=(t,f,s)=>({t,i:P(s,f)});
+const TB=S('Torque Special Biryanis','nb','Chicken Melow Biryani~360;Rambo Biryani~360;Pachimirchi Kodi Pulav~370;Punjabhi Biryani~390;Dum-Ka Murgh Biryani~390;Kandhari Chicken Biryani~390;Shahi Ghost Biryani (Half / Full)~420/699');
+const CS=S('Chef Specials','b','Chef Special Veg~399~v;Chef Special Non-Veg~449~n;Chef Special Sea Food~499~s');
+const BM=S('Barista Special Mocktails','b','Luminous Limer Elixer~220;Frosty Coffee Sunrise~240;Midnight Blue Latte~250;Pina-Colada~250;Pine-Biscus~280');
+const BS=S('Barista Special Shakes','b','Crunchy Moon~230;Strawberry Banana~230;Chocolate Brownie~250;Lotus Biscoff~270;Freaky Ferrero~280');
+const D=[
+{t:'Best Sellers & Specials',s:[S('Torque Special Smoothie Bowls','vb','Crunchy Fruit Biscuit Treat~399;Chocolate Fruit Frenzy~499;Fruit & Nutty Bliss~699'),TB,CS,BM,BS]},
+{t:'Starters & Fried Chicken',s:[S('Veg Starters','v','French Fries (Plain / Peri Peri / Cajun / Cheese)~170/190/200/230;Garlic Bread (Plain / Cheese / Stuffed / Assorted)~170/200/250/280;Onion Rings~180;Mushroom Popcorn~200;Quesadilla Veg~210;Chilli Toast~220;Corn Cheese Balls~240;Corn Cheese Rolls~260;Paneer Popcorn~260;Paneer Chips~280;Veg Manchuria~200;Crispy Corn~210;Crispy Baby Corn~210;Chilli Baby Corn~220;Chilli Mushroom~230;Pepper Mushroom~240;Butter Garlic Mushroom~250;Paneer 65~250;Chilli Paneer~260;Paneer Majestic~260;Butter Garlic Paneer~270'),
+S('Non-Veg Starters','n','Crunchy Egg~200;Chilli Egg~220;Chicken Tenders~210;Chicken Chips~220;Chicken Cheese Bites~240;Chicken Cheese Balls~240;Quesadilla Non-Veg~250;Pesto Chicken~250;Chilli Chicken~270;Buffalo Wings~280;Chicken Majestic~280;Butter Garlic Chicken~290;Chilli Wings~300;Chicken Lollypop Wet / Dry~300;Fiery Chicken Delight~300;Cashew Chicken Balls~350;Crispy Cashewnut Chicken~450'),
+S('Seafood Starters','s','Apollo Fish~280;Chilli Garlic Fish~290;Butter Garlic Fish~300;Crispy Fried Fish~240;Fish Fingers~250;Pesto Fish~280;Hot Sauce Fish~300;Loose Prawn~290;Chilli Garlic Prawn~300;Butter Garlic Prawn~320;Shrimp Tempura~300;Prawn Popcorn~320'),CS,
+S('Fried Chicken','n','Chicken Popcorn~200;Chicken Strips 5pcs~220;Chicken Wings 5pcs~240;Chicken Legs (2 pcs / 4 pcs)~200/350'),
+S('Mayo Dips','v','Mayo~30;Peri Peri Mayo~40;Garlic Mayo~40;Mustard Mayo~40;Basil Mayo~50;Beetroot Mayo~50')]},
+{t:'Soups & Salads',s:[S('Veg Soups','v','Sweet Corn~130;Lemon Coriander~130;Tomato Basil~140;Cream of Mushroom~150'),
+S('Non-Veg Soups','n','Egg Drop Soup (Egg / Chicken)~120/140;Chicken Lemon Coriander~150;Chicken Sweet Corn~160;Cream of Mushroom with Chicken~170;Cream of Chicken~180'),
+S('Veg Salads','v','Caesar Salad~200;Greek Salad~210'),S('Non-Veg Salads','n','Egg Salad~220;Chicken Caesar Salad~240;Chicken Greek Salad~240')]},
+{t:'Mains & Biryanis',s:[TB,S('Veg Biryanis','v','Babycorn Biryani~250;Mushroom Biryani~280;Paneer Biryani~280;Ulavacharu Biryani~290;Mixed Veg Biryani~300'),
+S('Non-Veg Biryanis','n','Egg Biryani~240;Chicken Fry Piece Biryani (Half / Full)~170/260;Chicken Dum Biryani (Half / Full)~170/280;Chicken Wings Biryani~280;Chicken Joint Biryani~280;Afghani Chicken Biryani~310;Chicken Mughalai Biryani~310;Ulavacharu Chicken Biryani~320'),
+S('Seafood Biryanis','s','Fish Biryani~350;Prawn Biryani~380')]},
+{t:'Bowls & Fried Rice',s:[S('South Indian Rice Bowls','v','Mango Pickle Rice~169;Mudapappu Rice~169;Mudapappu Mango Pickle~179;Sambar Rice~189;Ulavacharu Rice~219;Curd Rice~169;Special Curd Rice~229'),
+S('Fried Chicken Rice Bowls','n','Popcorn Rice Bowl~280;Fried Wing Rice Bowl~320'),
+S('Veg Fried Rice','v','Veg Fried Rice~200;Mushroom Fried Rice~220;Paneer Fried Rice~230;Mixed Veg Fried Rice~240;Schezwan Veg Fried Rice~240'),
+S('Non-Veg Fried Rice','n','Egg Fried Rice~220;Schezwan Egg Fried Rice~250;Chicken Fried Rice~260;Special Chicken Fried Rice~300;Schezwan Chicken Fried Rice~310')]},
+{t:'Burgers, Wraps & Sandwiches',s:[S('Veg Burgers','v','Veg Pattie~180;Grilled Paneer~200;Crispy Paneer~210;Cheesy Pulled Veg~250'),
+S('Chicken Burgers','n','Chicken Pattie~200;Grilled Chicken~220;Crispy Chicken~240;Fried-Fish~250~s;Cheesy Pulled Chicken~280'),
+S('Veg Wraps','v','Mexican Veg~180;Grilled Paneer~200;Mushroom & Corn~210;Paneer BBQ~220'),
+S('Chicken Wraps','n','Mexican Chicken~210;Grilled Chicken~220;Shawarma Chicken~230;Chicken BBQ~240'),
+S('Veg Sandwiches','v','Sweet Corn~180;Cheese~190;Mexican~190;Grilled Paneer~200;Paneer BBQ~220'),
+S('Non-Veg Sandwiches','n','Cheese Omelette~190;Grilled Chicken~210;Mexican Chicken~220;BBQ Chicken~230;Fried Fish~240~s')]},
+{t:'Pastas, Pizzas & Continental',s:[S('Veg Pastas','v','Alfredo~220;Arrabbiata~230;Creamy Pesto~240;Commingle (Red / White)~250/250;Mac & Cheese~250'),
+S('Non-Veg Pastas','n','Chicken Alfredo~260;Chicken Arrabbiata~270;Chicken Creamy Pesto~280;Chicken Commingle (Red / White)~290/290;Chicken Mac & Cheese~300;Mexican Shrimp Pasta~320~s'),
+S('Pizzas','v','Indian Pizza~180;Margherita~190;BBQ Pizza~200;Bell Pepper Pizza~220;Makhani Pizza~240;Three Cheese Pizza~250'),
+S('Pizza Add-ons','','Veggies~60;Sweet Corn~60;Mushroom~60;Paneer~70;Chicken~80;Shrimp~100'),
+S('Continental Mains','','Lasagna Veg~250~v;Lasagna Non-Veg~300~n;Cajun Spiced Grilled Veg~350~v;Cajun Spiced Grilled Chicken~400~n;Harissa Grilled Fish with Saffron Rice~420~s;Grilled Prawn with Saffron Rice~450~s')]},
+{t:'Coffee, Teas & Mocktails',s:[S('Hot Teas with Milk','','Assam Tea~60;Darjeeling Tea~80'),
+S('Hot Teas without Milk','','Lemon Tea~70;Ginger Lemon Tea~90;Rose Tea~100;Chamomile~120;Butterfly Pea Tea~130;Lavender Tea~140;Hibiscus Tea~150'),
+S('Iced Teas','','Lemon Iced Tea~150;Peach Iced Tea~160;Strawberry Iced Tea~170;Raspberry Iced Tea~180;Cranberry Iced Tea~180'),
+S('Mocktails','','Virgin Mojito~140;Virgin Strawberry Mojito~160;Cream of Sky~160;Green Apple Mint Mojito~170;Watermelon Mojito~170;Cranberry Mojito~180;Raspberry Mojito~180;Coconut Mojito~190;Kiwi Mojito~190;Litchi Blast~200;Pulpy Pineapple~200;Orange Mint Mojito~200'),BM]},
+{t:'Shakes, Juices & Lassis',s:[S('Shakes · Milk / Thick','','Vanilla~150/180;Strawberry~150/180;Butterscotch~160/190;Chocolate~160/190;Caramel~160/190;Black Currant~170/200;Blueberry~170/200;Smash Oreo Cookies~170/200;Snicker Bar~180/210;Kitkat Crispy~180/210;Nutella Supercrema~190/210;Hazelnut~190/210'),BS,
+S('Fresh Juices','','Banana~89;Muskmelon~89;Watermelon~99;Pineapple~99;Fresh Orange~119;Basil Lime Orange~139'),
+S('Healthy Juices','','Carrot~89;Beetroot~89;Spinach Beetroot~119;Carrot Spinach~119;Spinach Banana~129'),
+S('Lassis','','Plain~80;Banana~90;Strawberry~100;Mango~120;Chocolate~140'),
+S('Water & Soft Drinks','','Water Bottle 500 ml~15;Water Bottle 1 L~30;Soft Drink – Coke, Thums Up or Sprite~30;Ice Cream Scoop~49')]},
+{t:'Kunafas & Desserts',s:[S('Kunafas','','Plain~189;Chocolate~219;Hazelnut~249;Nutella~249;Oreo~249'),
+S('Fruit Kunafas','','Banana~299;Mango~329~z;Strawberry~349~z;Blueberry~379~z;Mixed Fruit~399'),
+S('Fruit Bowls','','Classic Fruit Bowl~149;Delight Fruit Bowl~199;Torque Delight Fruit Bowl~249'),
+S('Ice Cream Bowls','','Two-Way Treat~199;Four-Flavor Fantasy~249;Torque Ultimate Scoop~349'),
+S('Desserts','','Gulab Jamun~99;Gulab Jamun with Ice Cream~149;Tutty Fruity~199;Strawberry Delight Mug~229;Brownie~130;Brownie with Ice Cream~150;Oreo / Hazelnut / Nutella Brownie~200;Chocolate Avalanche~250')]}];
+const BASES='Pesto Herb Rice,Butter Garlic Rice,Herb Rice,Minced Mushroom,Cilantro Rice,Sweet Corn Elite Rice,Mexican Rice,Cajun Rice,Spinach Rice,Jeera Rice,Dum Rice,Herb Thyme Rice,Turmeric Rice,Creamy Rice,Mutton Flavoured Rice'.split(','),T=[['Veg',149],['Chicken',159],['Seafood',169]];
+const F={all:{test:()=>1},v:/v/,n:/[ns]/,s:/s/,b:/b/,z:/z/};
+let cat=-1,flt='all',q='',bt=0;const Q={},R={},C={};
+const rs=n=>'₹'+n,key=(s,it,i)=>s.t+'|'+it.n+'|'+i,bn=n=>n.replace(/ \(.+\)$/,'');
+const dot=f=>f.includes('s')?'s':f.includes('n')?'n':f.includes('v')?'v':'';
+const lab=(it,s,i)=>{const m=it.n.match(/\((.+)\)$/)||s.t.match(/· (.+)$/);return m?(m[1].split(' / ')[i]||''):''};
+const qn=k=>(Q[k]||{}).q||0;
+const chips=(it,s)=>it.p.map((p,i)=>{const k=key(s,it,i),l=lab(it,s,i),n=qn(k);R[k]={n:bn(it.n)+(l?' – '+l:''),s:s.t,p};
+return `<div class="ch">${l?`<small>${l}</small>`:''}<b>${rs(p)}</b>${n?`<span class="st"><button data-a="m" data-k="${k}">−</button><em>${n}</em><button data-a="p" data-k="${k}">+</button></span>`:`<button class="add" data-a="p" data-k="${k}" aria-label="Add">+</button>`}</div>`}).join('');
+const card=(it,s,c)=>`<div class="card${it.p.some((_,i)=>qn(key(s,it,i)))?' sel':''}" data-c="${c}"><i class="dot ${dot(it.f)}"></i><div class="nm">${bn(it.n)}${it.f.includes('b')?'<span class="bs">★ Best Seller</span>':''}${it.f.includes('z')?'<span class="sz">Seasonal</span>':''}</div><div class="pr">${chips(it,s)}</div></div>`;
+const bld=()=>`<div class="card bld"><h3>Build Your Own Rice Bowl</h3><label>Rice base<select id="bb">${BASES.map(x=>`<option>${x}</option>`).join('')}</select></label><div class="tr">${T.map((t,i)=>`<button class="p${i==bt?' on':''}" data-a="t" data-t="${i}">${t[0]} ${rs(t[1])}</button>`).join('')}</div><button class="add2" data-a="bld">Add to My List · <b id="bp">${rs(T[bt][1])}</b></button></div>`;
+function hub(){cat=-1;$('#app').innerHTML=`<header class="hd"><div class="logo">${LG}</div></header><div class="strip slat"></div><div class="grid">${D.map((c,i)=>`<button class="tile${i?'':' hero'}" style="--d:${i*.06}s" data-a="cat" data-i="${i}">${i?'':'<span class="bs">★ Best Seller</span>'}<span class="ic">${ic(i)}</span><span><span class="tn">${c.t}</span><span class="tc">${c.s.reduce((a,s)=>a+s.i.length,0)} items</span></span></button>`).join('')}</div>`;scrollTo(0,0)}
+function menu(i){cat=i;flt='all';q='';$('#app').innerHTML=`<div class="bar"><div class="r1"><button class="back" data-a="back">← All Branches</button><input id="s" type="search" placeholder="Search dishes" autocomplete="off"></div><div class="pills">${D.map((c,j)=>`<button class="p${j==i?' on':''}" data-a="cat" data-i="${j}">${c.t}</button>`).join('')}</div><div class="chips">${[['all','All'],['v','Veg'],['n','Non-Veg'],['s','Seafood'],['b','Best Seller'],['z','Seasonal']].map(([k,l])=>`<button class="p${k=='all'?' on':''}" data-a="f" data-f="${k}">${l}</button>`).join('')}</div></div><main id="ls"></main>`;list();scrollTo(0,0);const o=$('.pills .on');o.parentNode.scrollLeft=o.offsetLeft-24}
+function list(){const f=F[flt],k=q.toLowerCase();let id=0,h='';D[cat].s.forEach(s=>{const a=s.i.filter(it=>f.test(it.f)&&(!k||it.n.toLowerCase().includes(k)));if(!a.length)return;h+=`<h2 class="sh">${s.t}</h2>`;a.forEach(it=>{const c='c'+id++;C[c]={it,s};h+=card(it,s,c)})});
+if(cat==4&&flt=='all'&&!k)h=bld()+h;
+const L=$('#ls');L.innerHTML=h||'<p class="em">No dishes found</p>';
+L.querySelectorAll('.card[data-c]').forEach((el,n)=>{if(n<9){el.style.cssText=`--d:${(Math.random()*.5).toFixed(2)}s;--x:${(Math.random()*50-25)|0}px;--r:${(Math.random()*8-4).toFixed(1)}deg`;el.classList.add('drop')}})}
+function sync(){document.querySelectorAll('.card[data-c]').forEach(el=>{const{it,s}=C[el.dataset.c];el.querySelector('.pr').innerHTML=chips(it,s);el.classList.toggle('sel',it.p.some((_,i)=>qn(key(s,it,i))))});
+const L=Object.entries(Q).filter(([,x])=>x.q),n=L.reduce((a,[,x])=>a+x.q,0),t=L.reduce((a,[,x])=>a+x.q*x.p,0);
+$('#cb').classList.toggle('show',n>0);$('#cb span').textContent=`${n} item${n>1?'s':''} · ${rs(t)}`;$('#tt').textContent=rs(t);
+$('#dl').innerHTML=L.map(([k,x])=>`<div class="ln"><div><b>${x.n}</b><small>${x.s}</small></div><span class="st"><button data-a="m" data-k="${k}">−</button><em>${x.q}</em><button data-a="p" data-k="${k}">+</button></span><span class="lp">${rs(x.q*x.p)}</span></div>`).join('')||'<p class="em2">Your list is empty</p>';if(!n)$('#dr').classList.remove('on');return[L,t]}
+const add=(k,d)=>{if(!Q[k])Q[k]={...R[k],q:0};Q[k].q=Math.max(0,Q[k].q+d);sync()};
+const EM=[[/biryani|pulav/i,'🍛'],[/burger/i,'🍔'],[/wrap/i,'🌯'],[/sandwich/i,'🥪'],[/pizza/i,'🍕'],[/pasta|lasagna/i,'🍝'],[/shake/i,'🥤'],[/juice/i,'🧃'],[/lassi/i,'🥛'],[/iced/i,'🧋'],[/tea/i,'🍵'],[/mojito|mocktail|barista|litchi|cream of sky|pulpy/i,'🍹'],[/kunafa|dessert|brownie|jamun|avalanche|tutty/i,'🍰'],[/ice cream|scoop/i,'🍨'],[/smoothie|fruit/i,'🥣'],[/soup/i,'🍲'],[/salad/i,'🥗'],[/rice|bowl/i,'🍚'],[/seafood|fish|prawn|shrimp/i,'🦐'],[/veg starters|mayo/i,'🍟'],[/chicken|wing|starter|egg|chef/i,'🍗'],[/water|drink/i,'💧']];
+function burst(x,y){for(let i=0;i<8;i++){const s=document.createElement('span');s.className='fl';s.style.fontSize='16px';s.textContent='✦';document.body.append(s);const a=i/8*6.28,d=34+Math.random()*22;s.animate([{transform:`translate(${x}px,${y}px) scale(1)`,opacity:1},{transform:`translate(${x+Math.cos(a)*d}px,${y+Math.sin(a)*d}px) scale(.3)`,opacity:0}],{duration:650,easing:'ease-out'}).onfinish=()=>s.remove()}}
+function fly(k){const m=R[k];if(!m||$('#dr').classList.contains('on')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;const e=EM.find(x=>x[0].test(m.s+' '+m.n)),s=document.createElement('span');s.className='fl';s.textContent=e?e[1]:'🍽️';document.body.append(s);const W=innerWidth,H=innerHeight,tx=W/2+Math.min(W*.92,520)/2-46,ty=H-44-(parseFloat(getComputedStyle(document.documentElement).paddingBottom)||0);
+s.animate([{transform:`translate(14px,${H-70}px) scale(.5) rotate(-30deg)`,opacity:.2},{transform:`translate(${tx*.45}px,${H*.35}px) scale(1.7) rotate(200deg)`,opacity:1,offset:.5},{transform:`translate(${tx}px,${ty}px) scale(.7) rotate(420deg)`,opacity:1}],{duration:950,easing:'cubic-bezier(.3,.6,.4,1)'}).onfinish=()=>{s.remove();burst(tx,ty);$('#cb').animate([{scale:1},{scale:1.07},{scale:1}],{duration:380,easing:'ease-out'})}}
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+document.addEventListener('click',ev=>{const b=ev.target.closest('[data-a]');if(!b)return;const a=b.dataset.a;
+if(a=='p'||a=='m'){add(b.dataset.k,a=='p'?1:-1);if(a=='p')fly(b.dataset.k)}
+else if(a=='cat'){const i=+b.dataset.i;if(b.classList.contains('tile')){b.querySelector('.ic').classList.add('shk');setTimeout(()=>menu(i),450)}else menu(i)}else if(a=='back')hub();
+else if(a=='f'){flt=b.dataset.f;document.querySelectorAll('.chips .p').forEach(x=>x.classList.toggle('on',x==b));list()}
+else if(a=='t'){bt=+b.dataset.t;document.querySelectorAll('.tr .p').forEach(x=>x.classList.toggle('on',x==b));$('#bp').textContent=rs(T[bt][1])}
+else if(a=='bld'){const s=$('#bb').value,k='bld|'+s+'|'+bt;R[k]={n:`Rice Bowl: ${s} + ${T[bt][0]}`,s:'Build Your Own Rice Bowl',p:T[bt][1]};add(k,1);fly(k);b.firstChild.textContent='Added ✓ · ';setTimeout(()=>b.firstChild.textContent='Add to My List · ',1100)}
+else if(a=='open')$('#dr').classList.add('on');
+else if(a=='close'){if(ev.target===b)b.classList.remove('on')}
+else if(a=='show'){const[L,t]=sync(),n=$('#nt').value.trim();$('#sv').innerHTML=`<div class="sp2"><h2>Show this to your server</h2>${L.map(([,x])=>`<div class="sl"><span>${x.q}×</span><b>${x.n}</b></div>`).join('')}${n?`<p class="sn">Note: ${esc(n)}</p>`:''}<div class="stt">Estimated total ${rs(t)}</div><button class="go" data-a="hide">← Back to menu</button></div>`;$('#sv').classList.add('on');$('#dr').classList.remove('on')}
+else if(a=='hide')$('#sv').classList.remove('on');
+else if(a=='skip')$('#sp').classList.add('out')});
+document.addEventListener('input',e=>{if(e.target.id=='s'){q=e.target.value.trim();list()}});
+$('#sp .logo').innerHTML=LG;hub();sync();setTimeout(()=>$('#sp').classList.add('out'),1300);
+</script></body></html>
